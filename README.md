@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dina Salah</h1>
-<h3 align="center">Junior Quality Control (QC) Engineer | Manual & Automation Testing</h3>
+<h3 align="center">Midlevel Quality Control (QC) Engineer | Manual & Automation Testing</h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=600&lines=QA+Engineer+%7C+ISTQB+Prep;Automation+%26+Manual+Testing+Specialist;1+Year+of+Hands-on+Experience" alt="Typing SVG" />
@@ -8,7 +8,7 @@
 ---
 
 ### 💡 About Me
-- 🔬 I’m a **Junior QC Engineer** with **1 year** of experience in software quality assurance.
+- 🔬 I’m a **Midlevel QC Engineer** with **3 year** of experience in software quality assurance.
 - 🧪 Skilled in **Manual Testing**, **Automation using pytest**, and **API Testing**.
 - 📘 Preparing for **ISTQB Foundation Level** certification.
 - 🌍 Based in **Egypt**.
